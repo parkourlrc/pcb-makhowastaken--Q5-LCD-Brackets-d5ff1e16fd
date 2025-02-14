@@ -1,5 +1,5 @@
 # Q5 LCD Brackets
-Brackets for ease of installing Funnyplaying "Retro Pixel" IPS kits or similar in a DMG Game Boy or a MGB Game Boy Pocket (or Game Boy Light)
+Brackets for ease of installing Funnyplaying "Retro Pixel" IPS kits or similar in a DMG Game Boy or a MGB Game Boy Pocket (or Game Boy Light). Note: These brackets were all designed before custom plastic injection molded shells were available from the vendor. I'd recommend just using the vendor's shells instead of using these brackets with a modified original shell. 
 
 Tested working but still unfinished, will be updating files soon with better looking PCBs. Outline should be final but I want to add some art or something to the design. Current iteration of the MGB kit will show text when installed in a clear shell and I intend on fixing this. 
 
